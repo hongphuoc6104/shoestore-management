@@ -1,0 +1,31 @@
+target/
+.tools/
+data/
+
+# SQLite runtime & transient files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Packaged CD submission mirror (kept on disk for submission, never committed)
+DIA_CD_NOP_BAI/
+
+# Python & report/diagram intermediate build & internal audit files
+__pycache__/
+*.py[cod]
+docs/report/build/
+docs/report/review/
+docs/diagrams/tools/
+
+# Reference sample PDFs (kept locally on disk, never committed)
+[0-9][0-9]_*.pdf
+
+# Local caches & secrets (NEVER commit)
+.nblm/
+.notebooklm.json
+.env
+.env.*
+storage_state.json
+*cookies*.json
+*token*.json
